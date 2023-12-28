@@ -23,5 +23,3 @@ L'App non è presente su Google Play Store: per installarla basta seguire 4 semp
     Nota: scansionando una comanda la registrazione della consegna sarà automatica.
 
 - Per il corretto funzionamento dell'App, il telefono deve essere connesso a Internet
-
-    Nota: per ricevere supporto tecnico apri una [issue](https://github.com/delivery-pro/delivery-pro-wiki/issues) descrivendo il tuo problema, ti risponderemo il prima possibile.
