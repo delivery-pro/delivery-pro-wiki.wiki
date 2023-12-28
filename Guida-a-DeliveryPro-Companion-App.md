@@ -23,5 +23,3 @@ L'App non è presente su Google Play Store: per installarla basta seguire 4 semp
     Nota: prima di sincronizzare il campo di testo, ti consigliamo di aspettare che appaia il popup in basso che avvisa della chiamata in corso (a volte potrebbe infatti servire un po' più di tempo per la comunicazione tra l'App e il gestionale).
 
 - Per il corretto funzionamento dell'App, il telefono deve essere connesso a Internet; ricordarsi inoltre di tenere l'App aperta in background e di riaprirla ogni volta che si riaccende il telefono
-
-    Nota: per ricevere supporto tecnico apri una [issue](https://github.com/delivery-pro/delivery-pro-wiki/issues) descrivendo il tuo problema, ti risponderemo il prima possibile.
