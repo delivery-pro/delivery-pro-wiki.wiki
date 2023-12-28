@@ -1,5 +1,5 @@
 ## Installazione del server locale di stampa in Windows
-1. Scarica e apri il file `DeliveryPro_Server_Stampa_Installer.exe`.
+1. [Scarica](https://github.com/delivery-pro/delivery-pro-wiki/raw/main/DeliveryPro_Server_Stampa_Installer.exe) e apri il file `DeliveryPro_Server_Stampa_Installer.exe`.
 
 2. Nella finestra che si aprirà clicca su `Install` e attendi la fine del processo di installazione, poi clicca su `Close`.
 
