@@ -6,11 +6,11 @@
 3. Per verificare che l'installazione è andata a buon fine, clicca sul collegamento a `DeliveryPro Server Stampa` presente nel menu Start oppure clicca su [questo link](http://localhost:8000): dovrebbe aprirsi una scheda del browser che mostra il server in esecuzione.
 
 ## Utilizzo dell'applicazione web
-In ogni momento puoi recarti nelle [impostazioni stampante](https://www.deliverypro.cloud/#/settings-printers) su DeliveryPro per aprire l'applicazione web del server locale di stampa:
+In ogni momento puoi recarti nelle [impostazioni stampante](https://app.deliverypro.cloud/#/settings-printers) su DeliveryPro per aprire l'applicazione web del server locale di stampa:
 
 - Clicca su `Printers` se vuoi vedere le stampanti salvate o se vuoi testare il funzionamento di una stampante (fai clic sull'icona della stampante per generare una comanda di prova).
 
-- Clicca su `Add Printer` per aggiungere i dati della tua stampante (gli stessi dati devono essere presenti anche nelle [impostazioni stampante](https://www.deliverypro.cloud/#/settings-printers) su DeliveryPro).
+- Clicca su `Add Printer` per aggiungere i dati della tua stampante (gli stessi dati devono essere presenti anche nelle [impostazioni stampante](https://app.deliverypro.cloud/#/settings-printers) su DeliveryPro).
 
 **N.B.:** per il corretto funzionamento dell'applicazione web deve essere presente almeno una stampante salvata, perciò ti consigliamo di inserire sempre una nuova stampante prima di cancellarne una (in linea di massima ti basta creare una nuova stampante usando i dati della stampante di default già presente prestando attenzione a cambiare l'indirizzo IP).
 
@@ -20,4 +20,4 @@ In ogni momento puoi recarti nelle [impostazioni stampante](https://www.delivery
 - Se riscontri dei malfunzionamenti, nella maggior parte dei casi puoi risolvere disinstallando il server di stampa e ripetendo l'installazione.
 
 ## Supporto
-Per ricevere supporto tecnico apri una [issue](https://github.com/so-spe/ppp/issues) descrivendo il tuo problema, ti risponderemo il prima possibile.
+Per ricevere supporto tecnico apri una [issue](https://github.com/delivery-pro/delivery-pro-wiki/issues) descrivendo il tuo problema, ti risponderemo il prima possibile.
