@@ -4,7 +4,7 @@ L'App non è presente su Google Play Store: per installarla basta seguire 4 semp
 1. Apri le Impostazioni
 2. Cerca la voce `Installa app sconosciute`
 3. Controlla che il tuo browser predefinito abbia l'opzione `Consenti da questa origine` attiva
-4. Scarica e apri il file APK per avviare l'installazione
+4. [Scarica](https://github.com/delivery-pro/delivery-pro-wiki/raw/main/DeliveryPro_Driver.apk) e apri il file APK per avviare l'installazione
 
     Nota: se non riesci a modificare le impostazioni, prova ad aprire il file scaricato e a seguire i messaggi a video.
 
