@@ -19,5 +19,3 @@ In ogni momento puoi recarti nelle [impostazioni stampante](https://app.delivery
 - All'avvio del tuo computer potresti veder apparire e scomparire una finestra: vuol dire semplicemente che il server si sta avviando.
 - Se riscontri dei malfunzionamenti, nella maggior parte dei casi puoi risolvere disinstallando il server di stampa e ripetendo l'installazione.
 
-## Supporto
-Per ricevere supporto tecnico apri una [issue](https://github.com/delivery-pro/delivery-pro-wiki/issues) descrivendo il tuo problema, ti risponderemo il prima possibile.
