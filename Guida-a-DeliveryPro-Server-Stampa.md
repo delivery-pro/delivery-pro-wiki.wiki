@@ -10,7 +10,7 @@ In ogni momento puoi recarti nelle [impostazioni stampante](https://app.delivery
 
 - Clicca su `Printers` se vuoi vedere le stampanti salvate o se vuoi testare il funzionamento di una stampante (fai clic sull'icona della stampante per generare una comanda di prova).
 
-- Clicca su `Add Printer` per aggiungere i dati della tua stampante (gli stessi dati devono essere presenti anche nelle [impostazioni stampante](https://app.deliverypro.cloud/#/settings-printers) su DeliveryPro).
+- Clicca su `Add Printer` per aggiungere i dati della tua stampante (gli stessi dati dovranno poi essere presenti anche nelle [impostazioni stampante](https://app.deliverypro.cloud/#/settings-printers) su DeliveryPro): per la stampante consigliata si raccomanda di usare porta=9100 e characters_per_line=80.
 
 **N.B.:** per il corretto funzionamento dell'applicazione web deve essere presente almeno una stampante salvata, perciò ti consigliamo di inserire sempre una nuova stampante prima di cancellarne una (in linea di massima ti basta creare una nuova stampante usando i dati della stampante di default già presente prestando attenzione a cambiare l'indirizzo IP).
 
